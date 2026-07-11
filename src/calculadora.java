@@ -20,6 +20,11 @@ public class calculadora {
                 case 5 -> System.out.println("\n¡Gracias por usar la calculadora! Saliendo...");
                 default -> System.out.println("\n[Error] Opción no válida. Intente de nuevo.");
             }
+            
+            System.out.println("\nPresione Enter para continuar...");
+            scanner.nextLine();
+            scanner.nextLine();
+            
             System.out.println();
         } while (opcion != 5);
     }
