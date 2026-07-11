@@ -25,7 +25,7 @@ public class calculadora {
     }
 
     private static void mostrarMenu() {
-        System.out.println("1CALCULADORA");
+        System.out.println("---Calculadora---");
         System.out.println("1. Sumar");
         System.out.println("2. Restar");
         System.out.println("3. Multiplicar");
@@ -38,21 +38,21 @@ public class calculadora {
         System.out.println("\n--- Operación: Suma ---");
         double a = leerDouble("Ingrese el primer número: ");
         double b = leerDouble("Ingrese el segundo número: ");
-        System.out.printf("Resultado: %.0f + %.0f = %.2f%n", a, b, (a + b));
+        System.out.printf("Resultado: %.2f + %.2f = %.2f%n", a, b, (a + b));
     }
 
     private static void ejecutarResta() {
         System.out.println("\n--- Operación: Resta ---");
         double a = leerDouble("Ingrese el primer número: ");
         double b = leerDouble("Ingrese el segundo número: ");
-        System.out.printf("Resultado: %.0f - %.0f = %.2f%n", a, b, (a - b));
+        System.out.printf("Resultado: %.2f - %.2f = %.2f%n", a, b, (a - b));
     }
 
     private static void ejecutarMultiplicacion() {
         System.out.println("\n--- Operación: Multiplicación ---");
         double a = leerDouble("Ingrese el primer número: ");
         double b = leerDouble("Ingrese el segundo número: ");
-        System.out.printf("Resultado: %.0f * %.0f = %.2f%n", a, b, (a * b));
+        System.out.printf("Resultado: %.2f * %.2f = %.2f%n", a, b, (a * b));
     }
 
     private static void ejecutarDivision() {
@@ -63,7 +63,7 @@ public class calculadora {
         if (b == 0) {
             System.out.println("[Error] No se puede dividir entre cero.");
         } else {
-            System.out.printf("Resultado: %.0f / %.0f = %.2f%n", a, b, (a / b));
+            System.out.printf("Resultado: %.2f / %.2f = %.2f%n", a, b, (a / b));
         }
     }
 
